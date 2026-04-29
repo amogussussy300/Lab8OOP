@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLApp", "SQLApp\SQLApp.csproj", "{7F67CA1B-DE48-4FF7-8D02-6C6D24472688}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F67CA1B-DE48-4FF7-8D02-6C6D24472688}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F67CA1B-DE48-4FF7-8D02-6C6D24472688}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F67CA1B-DE48-4FF7-8D02-6C6D24472688}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F67CA1B-DE48-4FF7-8D02-6C6D24472688}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BEB673B5-4C1C-410C-A1DF-2C169D086C8C}
+	EndGlobalSection
+EndGlobal
